@@ -1,0 +1,10 @@
+echo.db*
+*.sqlite*
+*.db
+.env*
+*.pem
+*.key
+*.part
+node_modules/
+__pycache__/
+*.log
